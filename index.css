@@ -1,0 +1,153 @@
+body {
+    margin: 0;
+    font-family: Verdana, sans-serif;
+    background-color: #f4f6f8;
+    color: #222;
+    text-align: center;
+}
+
+/* Navbar */
+header {
+    background-color: #ffffff;
+    border-bottom: 2px solid #ddd;
+    padding: 15px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.brand {
+    font-size: 20px;
+    font-weight: bold;
+    color: #1e6091;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    color: #1e6091;
+    text-decoration: underline;
+}
+
+button {
+    padding: 8px 14px;
+    border: 1px solid #ccc;
+    background-color: #eee;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ddd;
+}
+
+.blue-btn {
+    background-color: #1e6091;
+    color: white;
+    border: none;
+}
+
+.blue-btn:hover {
+    background-color: #15466b;
+}
+
+/* Hero */
+.hero {
+    background-color: #e3eef7;
+    padding: 40px 15px;
+}
+
+#status {
+    color: #1e6091;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Sections */
+.section {
+    padding: 30px 15px;
+}
+
+/* Board */
+table {
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+td {
+    width: 35px;
+    height: 35px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.light {
+    background-color: #ffffff;
+}
+
+.dark {
+    background-color: #a9c6de;
+}
+
+/* Feature Boxes */
+.box-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.box {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 180px;
+}
+
+.box:hover {
+    border-color: #1e6091;
+}
+
+/* CTA */
+.cta {
+    background-color: #dce8f2;
+    padding: 30px 15px;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    padding: 15px;
+    font-size: 13px;
+}
+
+footer a {
+    color: #8ecae6;
+    text-decoration: none;
+}
+#menu-btn {
+    display: none;
+}
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    #menu-btn {
+        display: inline-block;
+    }
+    #nav-links {
+        display: none;
+        width: 100%;
+        margin: 10px 0;
+    }
+    #nav-links a {
+        display: block;
+        margin: 5px 0;
+    }
+}

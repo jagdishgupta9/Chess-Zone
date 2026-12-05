@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Zone</title>
+    <link rel="stylesheet" href="/index.css">
+</head>
+<body>
+
+    <!-- 1. Navigation Bar -->
+    <header>
+        <nav>
+            <div class="brand">Chess Zone</div>
+            <button id="menu-btn" onclick="showMenu()">☰</button>
+            <div id="nav-links">
+                <a href="#top">Home</a>
+                <a href="#board">Board</a>
+                <a href="#features">Features</a>
+                <a href="#join">Join</a>
+            </div>
+            <div>
+                <button onclick="loginMsg()">Log In</button>
+                <button class="blue-btn" onclick="signupMsg()">Sign Up</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 2. Hero Section -->
+        <section id="top" class="hero">
+            <h1>Learn and Play Chess</h1>
+            <p>A simple place to practice chess moves and play with friends.</p>
+            <button class="blue-btn" onclick="startPlay()">Play Now</button>
+            <p id="status">Status: Ready to play</p>
+        </section>
+
+        <!-- 3. Chessboard Preview -->
+        <section id="board" class="section">
+            <h2>Practice Board</h2>
+            <p>Click any piece to check its name:</p>
+            <table border="1" align="center">
+                <tr>
+                    <td class="light" onclick="checkPiece('Rook')">R</td>
+                    <td class="dark" onclick="checkPiece('Knight')">N</td>
+                    <td class="light" onclick="checkPiece('Bishop')">B</td>
+                    <td class="dark" onclick="checkPiece('Queen')">Q</td>
+                    <td class="light" onclick="checkPiece('King')">K</td>
+                    <td class="dark" onclick="checkPiece('Bishop')">B</td>
+                    <td class="light" onclick="checkPiece('Knight')">N</td>
+                    <td class="dark" onclick="checkPiece('Rook')">R</td>
+                </tr>
+                <tr>
+                    <td class="dark" onclick="checkPiece('Pawn')">P</td>
+                    <td class="light" onclick="checkPiece('Pawn')">P</td>
+                    <td class="dark" onclick="checkPiece('Pawn')">P</td>
+                    <td class="light" onclick="checkPiece('Pawn')">P</td>
+                    <td class="dark" onclick="checkPiece('Pawn')">P</td>
+                    <td class="light" onclick="checkPiece('Pawn')">P</td>
+                    <td class="dark" onclick="checkPiece('Pawn')">P</td>
+                    <td class="light" onclick="checkPiece('Pawn')">P</td>
+                </tr>
+                <tr>
+                    <td class="light"></td><td class="dark"></td><td class="light"></td><td class="dark"></td>
+                    <td class="light"></td><td class="dark"></td><td class="light"></td><td class="dark"></td>
+                </tr>
+                <tr>
+                    <td class="dark"></td><td class="light"></td><td class="dark"></td><td class="light"></td>
+                    <td class="dark"></td><td class="light"></td><td class="dark"></td><td class="light"></td>
+                </tr>
+                <tr>
+                    <td class="light" onclick="checkPiece('Pawn')">P</td>
+                    <td class="dark" onclick="checkPiece('Pawn')">P</td>
+                    <td class="light" onclick="checkPiece('Pawn')">P</td>
+                    <td class="dark" onclick="checkPiece('Pawn')">P</td>
+                    <td class="light" onclick="checkPiece('Pawn')">P</td>
+                    <td class="dark" onclick="checkPiece('Pawn')">P</td>
+                    <td class="light" onclick="checkPiece('Pawn')">P</td>
+                    <td class="dark" onclick="checkPiece('Pawn')">P</td>
+                </tr>
+                <tr>
+                    <td class="dark" onclick="checkPiece('Rook')">R</td>
+                    <td class="light" onclick="checkPiece('Knight')">N</td>
+                    <td class="dark" onclick="checkPiece('Bishop')">B</td>
+                    <td class="light" onclick="checkPiece('Queen')">Q</td>
+                    <td class="dark" onclick="checkPiece('King')">K</td>
+                    <td class="light" onclick="checkPiece('Bishop')">B</td>
+                    <td class="dark" onclick="checkPiece('Knight')">N</td>
+                    <td class="light" onclick="checkPiece('Rook')">R</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- 4. Features Section -->
+        <section id="features" class="section">
+            <h2>What You Can Do</h2>
+            <div class="box-container">
+                <div class="box">
+                    <h3>Play Online</h3>
+                    <p>Play quick matches with other beginners.</p>
+                </div>
+                <div class="box">
+                    <h3>Puzzles</h3>
+                    <p>Solve easy daily chess problems.</p>
+                </div>
+                <div class="box">
+                    <h3>Lessons</h3>
+                    <p>Read basic rules and opening tips.</p>
+                </div>
+                <div class="box">
+                    <h3>Tournaments</h3>
+                    <p>Join weekend student chess games.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Call to Action -->
+        <section id="join" class="cta">
+            <h2>Want to Save Your Games?</h2>
+            <p>Sign up for free in just one click.</p>
+            <button class="blue-btn" onclick="signupMsg()">Create Account</button>
+        </section>
+    </main>
+
+    <!-- 6. Footer -->
+    <footer>
+        <p><a href="#">About</a> | <a href="#">Rules</a> | <a href="#">Help</a></p>
+        <p>Follow: YouTube | Twitter | Instagram</p>
+        <p>© 2026 ChessZone Student Project</p>
+    </footer>
+
+    <script src="/index.js"></script>
+
+</body>
+
+</html>
